@@ -1,3 +1,9 @@
 [submodule "menuclocks"]
 	path = menuclocks
 	url = https://github.com/vincy-cheng/menuclocks.git
+[submodule "command-copier"]
+	path = command-copier
+	url = https://github.com/vincy-cheng/command-copier.git
+[submodule "media-fetcher"]
+	path = media-fetcher
+	url = https://github.com/vincy-cheng/media-fetcher.git
