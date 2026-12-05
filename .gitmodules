@@ -7,3 +7,6 @@
 [submodule "media-fetcher"]
 	path = media-fetcher
 	url = https://github.com/vincy-cheng/media-fetcher.git
+[submodule "photos-backup"]
+	path = photos-backup
+	url = https://github.com/vincy-cheng/photos-backup.git

@@ -9,6 +9,7 @@ A collection of small, independent projects, included here as Git submodules.
 | [MenuClocks](https://github.com/vincy-cheng/menuclocks) | A native macOS menu bar world clock built with SwiftUI and AppKit. Requires macOS 13 or newer. |
 | [Command Copier](https://github.com/vincy-cheng/command-copier) | A desktop app for organizing, searching, and copying shell commands. |
 | [Media Fetcher](https://github.com/vincy-cheng/media-fetcher) | A desktop app, web UI, and CLI for downloading audio and video in multiple formats. |
+| [Photos Backup](https://github.com/vincy-cheng/photos-backup) | A macOS app that backs up original photos and videos from Apple Photos to a folder you choose. Requires macOS 26 or newer. |
 
 See each project’s README for usage, build instructions, and requirements.
 
